@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New core agent `ux-persona` (read-only, cheap tier `MODEL_QUICK`): plays a persona from the task prompt live in the in-app browser against staging/test only, invents all data and lists it, visible-typing and cheap-run rules, ranked findings with proposed tickets; never edits, files tickets or uses production.
+- Pack `payroll-gr`: skill `ux-persona-accountant-gr` (Greek accountant persona profile on fake data; never ERGANI/myDATA; correctness doubts are questions for the accountant). Delivered as a skill because packs override agents by name instead of adding generic ones.
+
 ## 0.7.0-beta — 2026-11-09
 
 Conversational start (phases 0-1 of the kit v2 plan). **Additive only**: `repo-types/`, the five packs, the core agents, prompts, `core/placeholders.yaml` and the existing `apply-kit.py` usage are unchanged. `--type` stays supported (nothing is deprecated in 0.x). New `scripts/baseline-0.6.4.json` lists every file that must stay byte-identical to v0.6.4; `check-kit.py` verifies it.
