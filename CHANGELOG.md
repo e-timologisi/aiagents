@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.8.0-beta — 2026-11-30
+## Unreleased
 
 - New core agent `ux-persona` (read-only, cheap tier `MODEL_QUICK`): plays a persona from the task prompt live in the in-app browser against staging/test only, invents all data and lists it, visible-typing and cheap-run rules, ranked findings with proposed tickets; never edits, files tickets or uses production.
 - Pack `payroll-gr`: skill `ux-persona-accountant-gr` (Greek accountant persona profile on fake data; never ERGANI/myDATA; correctness doubts are questions for the accountant). Delivered as a skill because packs override agents by name instead of adding generic ones.
